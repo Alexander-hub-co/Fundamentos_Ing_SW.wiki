@@ -24,11 +24,11 @@ Se sigue la jerarquía vista en clase. Cada nivel agrupa al siguiente:
 | **Theme** | Meses | 5 | Los módulos M1 a M5 |
 | **Epic** | Semanas | 20 | `Docs/Entrega-1/historias-de-usuario.md` |
 | **User Story** | Días | 51 | `Docs/Entrega-1/historias-de-usuario.md` |
-| **Task** | Horas | 347 | Las especificaciones de cada módulo |
+| **Task** | Horas | Se desglosan al planear cada sprint | `Docs/Planning/` |
 
 ## Los requisitos
 
-**198 requisitos funcionales** y **14 no funcionales**, repartidos en cinco
+**194 requisitos funcionales** y **14 no funcionales**, repartidos en cinco
 módulos. Están en `Docs/SRS/SRS-simplificado.md`.
 
 | Módulo | Requisitos funcionales |
@@ -37,7 +37,7 @@ módulos. Están en `Docs/SRS/SRS-simplificado.md`.
 | M2 · Configuración del establecimiento | 68 |
 | M3 · Convenios y descuentos | 20 |
 | M4 · Taquilla — vehículos | 30 |
-| M5 · Taquilla — bicicletas y fichas | 27 |
+| M5 · Taquilla — bicicletas y fichas | 23 |
 
 ### Cómo se escriben
 

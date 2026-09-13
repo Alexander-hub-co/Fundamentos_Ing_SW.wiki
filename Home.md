@@ -7,9 +7,13 @@ Pontificia Universidad Javeriana — Bogotá
 
 ---
 
-Un parqueadero cobra por tiempo, y ese cobro tiene que poder explicarse. Ésa es
-la idea que gobierna el sistema: cada movimiento guarda copia de la tarifa y del
-convenio que se le aplicaron, de modo que un cobro de hace un año puede
+**Parquivo es una aplicación web para administrar parqueaderos.** Reemplaza la
+libreta, la calculadora y el tarjetón de cartón con los que hoy trabaja la
+mayoría de los parqueaderos pequeños y medianos del país.
+
+Su objetivo es que todo el dinero que entra a un parqueadero quede registrado,
+atribuido a alguien y explicable. Cada movimiento guarda copia de la tarifa y
+del convenio que se le aplicaron, de modo que un cobro de hace un año puede
 justificarse aunque la tarifa ya no exista.
 
 Una sola instalación atiende a varios establecimientos a la vez, y cada uno
@@ -29,6 +33,17 @@ mantiene sus datos completamente separados de los demás.
 | **[[Gestión de Requerimientos]]** | Del requisito a la historia, al issue y a la tarea |
 | **[[Métricas de Calidad]]** | Qué se mide y cuánto da hoy |
 
+Los documentos de la entrega están en el repositorio: la
+[especificación de requisitos](../blob/main/Docs/SRS/SRS-simplificado.md), las
+[historias de usuario](../blob/main/Docs/Entrega-1/historias-de-usuario.md), los
+[casos de uso](../blob/main/Docs/Entrega-1/casos-de-uso.md), el
+[organigrama](../blob/main/Docs/Entrega-1/organigrama.md), el
+[calendario](../blob/main/Docs/Entrega-1/calendario.md), el
+[reporte gerencial](../blob/main/Docs/Entrega-1/reporte-gerencial.md), la
+[hoja de ruta](../blob/main/Docs/Arquitectura/roadmap.md), las
+[actas de reunión](../blob/main/Docs/Actas/) y la
+[guía de uso](../blob/main/Docs/UserGuide/).
+
 ---
 
 ## Estado actual
@@ -38,21 +53,29 @@ mantiene sus datos completamente separados de los demás.
 | **Sprint en curso** | Sprint 2 — cierra el 14 de septiembre |
 | **Entrega próxima** | Entrega 1, semana 7 |
 | **Módulos especificados** | 5 de 5 |
-| **Requisitos funcionales** | 198 |
+| **Requisitos funcionales** | 194 |
 | **Historias de usuario** | 51 |
+| **Casos de uso** | 6 |
+| **Actas de reunión** | 6 |
 | **Pantallas diseñadas** | 26 |
 
 ### Qué está hecho
 
-Los cinco módulos del sistema están especificados y construidos: plataforma,
-configuración del establecimiento, convenios, taquilla de vehículos y taquilla
-de bicicletas. La suite de pruebas automatizadas corre contra una base de datos
-real.
+Los cinco módulos están especificados por completo: plataforma, configuración
+del establecimiento, convenios, taquilla de vehículos y taquilla de bicicletas.
+El Sprint 1 cerró con 18 de 18 puntos y dejó la especificación, las historias
+de usuario con sus criterios de aceptación, los casos de uso y el modelo de
+características.
 
 ### En qué se trabaja ahora
 
-La primera entrega: planeación ágil, requisitos, casos de uso y estimación. El
-código fuente se incorpora al repositorio en el sprint siguiente.
+El Sprint 2: aislamiento entre establecimientos, autorización por rol,
+autenticación y representación del dinero en enteros. Son 21 puntos y cierra el
+14 de septiembre.
+
+El aislamiento va primero por decisión del equipo: montar la frontera entre
+establecimientos sobre un esquema que ya tiene movimientos y tarifas es el
+trabajo que nunca se termina de hacer bien.
 
 ---
 
