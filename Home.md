@@ -58,7 +58,7 @@ Los documentos de la entrega están en el repositorio: la
 | **Requisitos funcionales** | 194 |
 | **Historias de usuario** | 51 |
 | **Casos de uso** | 6 |
-| **Actas de reunión** | 6 |
+| **Actas de reunión** | 8 |
 | **Pantallas diseñadas** | 26 |
 
 ### Qué está hecho
