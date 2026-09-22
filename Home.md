@@ -119,4 +119,50 @@ A corto plazo, busco consolidar mi certificación CCNA y profundizar en administ
 A mediano plazo, quiero avanzar en Security+ y GICSP, ampliando mi experiencia hacia seguridad de sistemas OT/IoT
 A largo plazo, mi objetivo es especializarme en seguridad de infraestructura crítica y sistemas embebidos.
 
+### Cristian Quevedo
+
+Perfil
+
+Soy Cristian Quevedo, estudiante de cuarto semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, en Bogotá, Colombia. Mi graduación está prevista para 2028.
+Me interesa el desarrollo de software y la creación de productos tecnológicos. Mis principales áreas de interés son la inteligencia artificial, el desarrollo web y móvil, los videojuegos, las bases de datos y el emprendimiento. Me caracterizo por ser una persona creativa, curiosa y emprendedora.
+Formación académica
+Actualmente curso Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Durante mi formación he trabajado diferentes áreas de la informática, incluyendo programación, programación orientada a objetos, estructuras de datos, bases de datos, complejidad algorítmica y análisis y diseño de software.
+Entre las áreas académicas que más me han interesado se encuentran Bases de Datos y Análisis y Diseño de Software (ADS), especialmente por su relación con la construcción y estructuración de sistemas.
+
+Tecnologías
+
+Cuento con un nivel intermedio en C++, Java, Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, SQL, PostgreSQL, Git, GitHub y Linux.
+Mi experiencia se centra principalmente en el desarrollo de aplicaciones y sistemas que integran interfaces, lógica de negocio y bases de datos.
+
+Proyectos
+
+Parquivo 
+
+Parquivo es un sistema para la gestión y administración de parqueaderos. Permite controlar procesos como el registro de vehículos, entradas y salidas, cálculo de tarifas, gestión de usuarios y operadores, movimientos y jornadas de trabajo.
+El sistema está diseñado para adaptarse a diferentes establecimientos y actualmente opera en su versión final.
+
+Mblok
+
+Mblok es una aplicación para la gestión de finanzas personales. Permite organizar ingresos, gastos y préstamos, ofreciendo una forma sencilla de centralizar y consultar esta información.
+
+Actualmente se encuentra operativo.
+
+Oria
+
+Oria es un proyecto de asistente personal y académico basado en inteligencia artificial. Su propuesta consiste en adaptar la planificación y las recomendaciones a las preferencias y condiciones de cada usuario.
+Entre sus funciones planteadas se encuentran la organización académica, planificación de horarios, recordatorios, gestión de actividades y recomendaciones personalizadas.
+
+Actualmente se encuentra en etapa de desarrollo inicial.
+
+CQS Labs
+
+Soy el fundador de CQS Labs, una iniciativa dedicada al desarrollo de software y la creación de productos tecnológicos.
+CQS Labs representa mi proyecto de emprendimiento dentro del área de software y reúne tanto el desarrollo de productos propios como la creación de soluciones tecnológicas para necesidades específicas.
+
+Objetivos
+
+A corto plazo, busco fortalecer mis conocimientos técnicos y desarrollar proyectos cada vez más completos.
+A mediano plazo, quiero ampliar mi experiencia en el desarrollo de productos de software y continuar creando soluciones que puedan utilizarse en escenarios reales.
+A largo plazo, mi principal objetivo es consolidar CQS Labs como una empresa de software y desarrollar productos tecnológicos propios.
+
 **Docente:** Ing. Kerwin de Jesús Barros Somerson
