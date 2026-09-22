@@ -88,4 +88,6 @@ trabajo que nunca se termina de hacer bien.
 | Jacob Riveros | [@JacobRiveros67](https://github.com/JacobRiveros67) |
 | Santiago Arias | [@IngSantiArias](https://github.com/IngSantiArias) |
 
+## Informacion de Intregrantes
+
 **Docente:** Ing. Kerwin de Jesús Barros Somerson
