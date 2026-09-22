@@ -89,5 +89,34 @@ trabajo que nunca se termina de hacer bien.
 | Santiago Arias | [@IngSantiArias](https://github.com/IngSantiArias) |
 
 ## Informacion de Intregrantes
+###Santiago Arias
+
+Perfil
+
+Soy Santiago Arias, estudiante de cuarto semestre (de un total de ocho) de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, en Bogotá, Colombia.
+Mis áreas de interés están centradas en infraestructura, redes, sistemas Linux, IoT y ciberseguridad. Me caracterizo por ser una persona metódica y orientada a la práctica: prefiero construir y configurar sistemas reales antes que trabajar en el diseño o modelado abstracto de software.
+
+Formación académica
+
+Actualmente curso Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Durante mi formación he trabajado en áreas como estructuras de datos (C++), arquitectura de computadores, redes y programación orientada a objetos.
+Fuera del pénsum, estoy construyendo mi propia ruta de especialización en ciberseguridad: CCNA → Security+ → GICSP, con un enfoque particular en seguridad OT/IoT y sistemas embebidos.
+
+Tecnologías
+
+Cuento con experiencia práctica en Linux (Debian, Kali), redes (routing/switching, VPN con Tailscale), C++, administración de servidores (Samba/NAS, Pi-hole), virtualización (VirtualBox) y herramientas de pentesting ético (Nmap, Hydra, hping3, Metasploitable 2).
+
+Proyectos
+
+Home Lab de Ciberseguridad e Infraestructura
+
+Diseñé y monté un laboratorio personal compuesto por un servidor Debian headless y una máquina de ataque con Kali Linux, pensado para practicar administración de infraestructura y conceptos de pentesting en un entorno controlado y legal.
+En el servidor configuré Pi-hole, Tailscale y Samba/NAS, además de máquinas virtuales con VirtualBox. En el lado ofensivo, trabajé con Nmap, Hydra y hping3 contra mi propio servidor, y usé Metasploitable 2 como objetivo de práctica.
+Actualmente en desarrollo continuo, ampliando el laboratorio con nuevas prácticas de auditoría inalámbrica (ESP32 Marauder) y hardening del servidor.
+
+Objetivos
+
+A corto plazo, busco consolidar mi certificación CCNA y profundizar en administración de sistemas Linux e infraestructura de redes.
+A mediano plazo, quiero avanzar en Security+ y GICSP, ampliando mi experiencia hacia seguridad de sistemas OT/IoT
+A largo plazo, mi objetivo es especializarme en seguridad de infraestructura crítica y sistemas embebidos.
 
 **Docente:** Ing. Kerwin de Jesús Barros Somerson
