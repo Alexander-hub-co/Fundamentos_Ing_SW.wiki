@@ -50,7 +50,9 @@ Los documentos de la entrega están en el repositorio: la
 
 | | |
 |---|---|
-| **Sprint en curso** | Sprint 2 — cierra el 14 de septiembre |
+| **Sprint en curso** | Sprint 3 — cierra el 28 de septiembre |
+| **Sprints cerrados** | 2 de 5, con 39 de 39 puntos |
+| **Velocidad medida** | 19,5 puntos por sprint |
 | **Entrega próxima** | Entrega 1, semana 7 |
 | **Módulos especificados** | 5 de 5 |
 | **Requisitos funcionales** | 194 |
@@ -61,21 +63,28 @@ Los documentos de la entrega están en el repositorio: la
 
 ### Qué está hecho
 
-Los cinco módulos están especificados por completo: plataforma, configuración
-del establecimiento, convenios, taquilla de vehículos y taquilla de bicicletas.
-El Sprint 1 cerró con 18 de 18 puntos y dejó la especificación, las historias
-de usuario con sus criterios de aceptación, los casos de uso y el modelo de
-características.
+Los cinco módulos están especificados por completo. Van dos sprints cerrados,
+los dos con todo lo comprometido entregado:
+
+- **Sprint 1 · 18 de 18 puntos.** Especificación de requisitos, 51 historias de
+  usuario con sus criterios de aceptación, casos de uso, modelo de
+  características y modelo de datos.
+- **Sprint 2 · 21 de 21 puntos.** Aislamiento entre establecimientos verificado
+  en la base de datos, autorización por rol en el servidor, inicio de sesión con
+  cambio de contraseña obligatorio, e importes en enteros.
+
+El código fuente ya está en el repositorio, junto con las veintitrés capturas
+del sistema funcionando.
 
 ### En qué se trabaja ahora
 
-El Sprint 2: aislamiento entre establecimientos, autorización por rol,
-autenticación y representación del dinero en enteros. Son 21 puntos y cierra el
-14 de septiembre.
+**El Sprint 3**, que cierra el 28 de septiembre: registro de entrada de
+vehículos, clasificación del tipo según la placa, rechazo de entradas duplicadas
+y bloqueo de edición de los movimientos cerrados. Son 24 puntos.
 
-El aislamiento va primero por decisión del equipo: montar la frontera entre
-establecimientos sobre un esquema que ya tiene movimientos y tarifas es el
-trabajo que nunca se termina de hacer bien.
+Es el primer sprint que se compromete por encima de la velocidad medida, que es
+de 19,5. Se sostuvo porque las cuatro historias son del mismo bloque y se apoyan
+entre sí, y se dejó decidido de antemano qué se recorta si no alcanza.
 
 ---
 
