@@ -233,10 +233,6 @@ Proyectos
 
 appConductores: Aplicacion dedicada a conductores y dueños de carros para la gestion finaciera
 Nasa Space Challenge
-Objetivos
 
-A corto plazo, busco mejorar mis habilidades como ingeniero de sistemas, aprendiendo y entendiendo las áreas esenciales de la ingeniería de sistemas para poder aplicarlas en el futuro.
-A mediano plazo, quiero aplicar los conocimientos adquiridos a los modelos de IA, desarrollar más proyectos e involucrarme en otros para aportar el mayor potencial y colaboración posibles.
-A largo plazo, mi objetivo es ser Gerente General de Infinitum SCI Tech, una empresa familiar de tecnología e inteligencia artificial, en caso de que sea necesario.
 
 **Docente:** Ing. Kerwin de Jesús Barros Somerson
