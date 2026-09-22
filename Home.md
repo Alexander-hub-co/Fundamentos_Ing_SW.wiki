@@ -174,4 +174,69 @@ A corto plazo, busco fortalecer mis conocimientos técnicos y desarrollar proyec
 A mediano plazo, quiero ampliar mi experiencia en el desarrollo de productos de software y continuar creando soluciones que puedan utilizarse en escenarios reales.
 A largo plazo, mi principal objetivo es consolidar CQS Labs como una empresa de software y desarrollar productos tecnológicos propios.
 
+### Jacob Riveros
+
+Perfil
+
+Soy Jacob Riveros, estudiante de cuarto semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, en Bogotá, Colombia. Mi graduación está prevista para 2028.
+Me interesa el diseño, la creación de agentes de IA, el modelado de sistemas de automatización, las bases de datos y el desarrollo web. Me caracterizo por ser una persona carismática, amable y emprendedora.
+**Formación académica**
+
+Actualmente curso Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Durante mi formación he trabajado en modelado de redes, programación, programación orientada a objetos, estructuras de datos, bases de datos y análisis y diseño de software.
+
+Entre las áreas académicas que más me han interesado se encuentran Estructuras de Datos, Análisis y Diseño de Software y Bases de Datos, ya que siento que me guían hacia la ocupación futura que desearía tener.
+
+Tecnologías
+
+Cuento con un nivel intermedio en Java, C++, C, JavaScript, R, HTML, SQL, Git, GitHub y Linux.
+
+Mi experiencia se centra principalmente en el entrenamiento de IA generativa, y en el desarrollo y diseño web.
+
+Proyectos
+
+Trankis
+
+He participado en Trankis, una IA psicóloga que sirve para ayudar a las personas y a compañías.
+
+Joyería Bezalel
+
+Una joyería que ayudé a crear y cuya página web administro actualmente.
+
+Objetivos
+
+A corto plazo, busco mejorar mis habilidades como ingeniero de sistemas, aprendiendo y entendiendo las áreas esenciales de la ingeniería de sistemas para poder aplicarlas en el futuro.
+
+A mediano plazo, quiero aplicar los conocimientos adquiridos a los modelos de IA, desarrollar más proyectos e involucrarme en otros para aportar el mayor potencial y colaboración posibles.
+
+A largo plazo, mi objetivo es ser Gerente General de Infinitum SCI Tech, una empresa familiar de tecnología e inteligencia artificial, en caso de que sea necesario.
+
+### Sergio Lara
+
+Perfil
+
+Soy Sergio Alexander Lara Bonilla, estudiante de cuarto semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, en Bogotá, Colombia. Mi graduación está prevista para 2028.
+Me interesa la robotica , la creación de agentes de IA, el modelado de sistemas de automatización y algoritmos computacionales, las bases de datos y el desarrollo web. Me caracterizo por ser una persona competitiva, social y objetiva
+
+**Formación académica**
+
+Actualmente curso Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Durante mi formación he trabajado en modelado de redes y bases de Datos, programación, programación orientada a objetos, estructuras de datos, bases de datos y análisis y diseño de software.
+
+Entre las áreas académicas que más me han interesado se encuentran Estructuras de Datos, Análisis y Diseño de Software, Bases de Datos y matematicas 
+
+Tecnologías
+
+Cuento con un nivel intermedio en Java, C++, C, JavaScript, HTML, SQL, Git, Linux, Python, Micropython, ROS.
+
+Mi experiencia se centra principalmente en el  desarrollo y diseño web y aplicaciones.
+
+Proyectos
+
+appConductores: Aplicacion dedicada a conductores y dueños de carros para la gestion finaciera
+Nasa Space Challenge
+Objetivos
+
+A corto plazo, busco mejorar mis habilidades como ingeniero de sistemas, aprendiendo y entendiendo las áreas esenciales de la ingeniería de sistemas para poder aplicarlas en el futuro.
+A mediano plazo, quiero aplicar los conocimientos adquiridos a los modelos de IA, desarrollar más proyectos e involucrarme en otros para aportar el mayor potencial y colaboración posibles.
+A largo plazo, mi objetivo es ser Gerente General de Infinitum SCI Tech, una empresa familiar de tecnología e inteligencia artificial, en caso de que sea necesario.
+
 **Docente:** Ing. Kerwin de Jesús Barros Somerson
