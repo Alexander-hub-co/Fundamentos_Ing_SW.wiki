@@ -89,7 +89,7 @@ trabajo que nunca se termina de hacer bien.
 | Santiago Arias | [@IngSantiArias](https://github.com/IngSantiArias) |
 
 ## Informacion de Intregrantes
-###Santiago Arias
+### Santiago Arias
 
 Perfil
 
