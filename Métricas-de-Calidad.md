@@ -2,20 +2,25 @@
 
 ## Qué se mide
 
-| Métrica | Valor actual | Cómo se obtiene |
-|---|---|---|
-| Pruebas automatizadas | **712** | `npx vitest run` |
-| Archivos de prueba | 83 | |
-| Líneas de aplicación | 26 902 | |
-| Líneas de prueba | 13 261 | |
-| Proporción prueba / código | **1 : 2** | |
-| Errores de tipos | **0** | `npx tsc --noEmit` |
-| Errores de análisis estático | **0** | `npx eslint src` |
-| Dependencias de producción | **6** | |
-| Migraciones de base de datos | 20 | |
+*Conteo del 23 de octubre de 2026.*
 
-La proporción de una línea de prueba por cada dos de aplicación no es casual:
-por este código pasa el dinero que cobra un parqueadero.
+| Métrica | Valor | Cómo se obtiene |
+|---|---|---|
+| Casos de prueba escritos | **660** | Bloques `it` y `test` en `tests/` |
+| Archivos de prueba | 82 | `ls tests/unit tests/integracion tests/aislamiento` |
+| Errores de tipos | **0** | `npm run typecheck` |
+| Errores de análisis estático | **0** | `npm run lint` |
+| Dependencias de producción | **6** | `package.json` |
+| Migraciones de base de datos | 20 | `src/db/migraciones/*.sql` |
+
+## Qué verifica la integración continua
+
+En cada *push* y *pull request*, [`.github/workflows/ci.yml`](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/.github/workflows/ci.yml)
+corre en orden: instalación, preparación de la base de pruebas, verificación de
+tipos, análisis estático, la **puerta de aislamiento** (pruebas que comprueban
+que un establecimiento no alcanza datos de otro), el resto de las pruebas y la
+compilación. Los resultados están en la pestaña
+[Actions](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/actions).
 
 ## Composición de la suite
 

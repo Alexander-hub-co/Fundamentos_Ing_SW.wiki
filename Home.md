@@ -48,43 +48,41 @@ Los documentos de la entrega están en el repositorio: la
 
 ## Estado actual
 
+*Corte: 23 de octubre de 2026.*
+
 | | |
 |---|---|
-| **Sprint en curso** | Sprint 3 — cierra el 28 de septiembre |
-| **Sprints cerrados** | 2 de 5, con 39 de 39 puntos |
-| **Velocidad medida** | 19,5 puntos por sprint |
-| **Entrega próxima** | Entrega 1, semana 7 |
+| **Sprint en curso** | Sprint 5 — cierra el 26 de octubre |
+| **Sprints cerrados** | 4 de 6, con 87 de 87 puntos |
+| **Velocidad media** | 21,75 puntos por sprint |
+| **Avance** | 105 de 122 puntos planificados |
+| **Entrega 2** | Entregada el 23 de octubre de 2026 |
+| **Entrega próxima** | Entrega Final, 16 de noviembre de 2026 |
 | **Módulos especificados** | 5 de 5 |
 | **Requisitos funcionales** | 194 |
 | **Historias de usuario** | 51 |
-| **Casos de uso** | 6 |
-| **Actas de reunión** | 8 |
-| **Pantallas diseñadas** | 26 |
+| **Actas de reunión** | 18 |
+| **Capturas del sistema** | 23 |
 
 ### Qué está hecho
 
-Los cinco módulos están especificados por completo. Van dos sprints cerrados,
-los dos con todo lo comprometido entregado:
+Cuatro sprints cerrados, todos con lo comprometido entregado:
 
-- **Sprint 1 · 18 de 18 puntos.** Especificación de requisitos, 51 historias de
-  usuario con sus criterios de aceptación, casos de uso, modelo de
-  características y modelo de datos.
-- **Sprint 2 · 21 de 21 puntos.** Aislamiento entre establecimientos verificado
-  en la base de datos, autorización por rol en el servidor, inicio de sesión con
-  cambio de contraseña obligatorio, e importes en enteros.
+- **Sprint 1 · 18 de 18 puntos.** Especificación, historias de usuario, casos de uso y modelo de datos.
+- **Sprint 2 · 21 de 21 puntos.** Aislamiento entre establecimientos, autorización por rol, inicio de sesión e importes en enteros.
+- **Sprint 3 · 24 de 24 puntos.** Registro de entrada, decisión entre entrada y salida por la placa, rechazo de duplicados y bloqueo de movimientos cerrados.
+- **Sprint 4 · 24 de 24 puntos.** Registro de salida, desglose del cobro, copia del cobro y tarifa obligatoria.
 
-El código fuente ya está en el repositorio, junto con las veintitrés capturas
-del sistema funcionando.
+### Entrega 2
+
+- [Diseño de la solución (SDD)](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Entrega-2/SDD.md): arquitectura, clases, componentes, secuencia, procesos, patrones y despliegue.
+- [Reporte gerencial](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Entrega-2/reporte-gerencial.md): estimado frente a real, estado de las tareas, problemas y soluciones.
+- [Estándares de programación](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Entrega-2/estandares-de-programacion.md).
+- Prototipo: la historia más difícil, HU-008 · Determinar entrada o salida según placa, implementada en [`src/`](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/src) con sus pruebas.
 
 ### En qué se trabaja ahora
 
-**El Sprint 3**, que cierra el 28 de septiembre: registro de entrada de
-vehículos, clasificación del tipo según la placa, rechazo de entradas duplicadas
-y bloqueo de edición de los movimientos cerrados. Son 24 puntos.
-
-Es el primer sprint que se compromete por encima de la velocidad medida, que es
-de 19,5. Se sostuvo porque las cuatro historias son del mismo bloque y se apoyan
-entre sí, y se dejó decidido de antemano qué se recorta si no alcanza.
+**El Sprint 5**, que cierra el 26 de octubre: supervisión remota, pruebas de la taquilla, historial de tarifas y gestión de usuarios. Lleva 18 de sus 26 puntos.
 
 ---
 

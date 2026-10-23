@@ -117,3 +117,22 @@ periodo de vigencia, y los cobros hechos bajo ella mantienen su importe.
 
 Esa regla —el historial es inmutable— es la que permite que los requisitos
 evolucionen sin que el pasado deje de tener sentido.
+
+---
+
+## Estado al 23 de octubre de 2026
+
+| | |
+|---|---|
+| Historias de usuario especificadas | 51, en [`historias-de-usuario.md`](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Entrega-1/historias-de-usuario.md) |
+| Requisitos funcionales | 194 |
+| Requisitos no funcionales | 14 |
+| Especificación vigente | [SRS 1.1](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/SRS/SRS-simplificado.md) |
+| Tablero | [KAMBAN_FIS_2630_G#](https://github.com/users/Alexander-hub-co/projects/1) |
+
+Las primeras historias del tablero (HU-001 a HU-010, issues #24 a #33) usan una
+numeración distinta a la del documento. La
+[tabla de equivalencias](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Entrega-1/historias-de-usuario.md#equivalencia-con-los-issues-de-github)
+las relaciona. Las 39 historias del documento que no estaban en el tablero
+tienen su *issue* (#125 a #163) en el milestone **Backlog**.
+

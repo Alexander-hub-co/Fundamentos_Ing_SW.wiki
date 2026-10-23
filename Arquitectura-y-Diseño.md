@@ -97,3 +97,34 @@ propio disparador, porque aparece impreso en tiques ya entregados.
 | Las fechas se interpretan en la zona de Colombia | Un cobro de las 21:00 debe caer en el día correcto al cuadrar la caja |
 | Cada movimiento guarda **quién hizo cada extremo** | Una entrada y su salida pueden ser de turnos distintos |
 | El cálculo del cobro es una **función pura** | Se puede probar sin base de datos y da siempre el mismo resultado |
+
+---
+
+## Diseño de la solución (Entrega 2)
+
+Resumen del [SDD](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Entrega-2/SDD.md).
+
+**Estilo.** Capas —presentación, dominio y acceso a datos— con
+Modelo-Vista-Controlador en la presentación: la vista son los componentes React,
+el controlador las *Server Actions* (`acciones.ts`) y el modelo los módulos de
+`src/dominio/` y `src/db/`.
+
+**Decisiones de arquitectura.**
+
+| Decisión | Motivo |
+|---|---|
+| El aislamiento entre establecimientos lo garantiza PostgreSQL con RLS | Un error en el código no puede filtrar datos de otro parqueadero |
+| Tres roles de base de datos | La aplicación en marcha nunca usa el rol dueño del esquema |
+| El cobro se guarda como copia dentro del movimiento | Un cambio de tarifa no altera lo ya cobrado |
+| La impresión sale del navegador de la caseta | El servidor no alcanza una impresora con dirección privada del local |
+
+**Patrones.**
+
+| Patrón | Dónde |
+|---|---|
+| Strategy | Los tres modelos de tarifa: por minuto, por intervalo y primera hora y fracción |
+| Singleton | El pool de conexiones a PostgreSQL (`src/db/pools.ts`) |
+| GRASP Controlador | Las *Server Actions* reciben los eventos y los delegan al dominio |
+| GRASP Experto | `Movimiento` sabe si está adentro y cuánto lleva; `Tarifa`, si está vigente |
+| GRASP Bajo acoplamiento | La taquilla depende de la interfaz de cálculo del cobro, no de su implementación |
+

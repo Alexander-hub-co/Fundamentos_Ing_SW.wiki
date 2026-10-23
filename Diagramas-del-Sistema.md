@@ -1,163 +1,54 @@
 # Diagramas del sistema
 
-## Contexto
+Los diagramas vigentes del diseño. Todos están en
+[`Docs/Diagramas/`](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas) del repositorio, con su fuente y su
+explicación, y se describen en el [SDD](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Entrega-2/SDD.md).
 
-Quién usa el sistema y con qué habla.
+## Arquitectura en capas con MVC
 
-```mermaid
-flowchart TB
-    AG["Administrador general<br/>opera la plataforma"]
-    AP["Administrador de parqueadero<br/>configura y supervisa"]
-    OP["Operario<br/>atiende la taquilla"]
+![Arquitectura en capas con MVC](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/arquitectura-capas.png?raw=true)
 
-    SYS["<b>Parquivo</b><br/>Gestión de parqueaderos"]
+## Análisis ECB
 
-    DB[("PostgreSQL<br/>aislamiento por fila")]
-    IMP["Impresora térmica<br/>comprobantes"]
+![Análisis ECB](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/analisis-ecb.png?raw=true)
 
-    AG --> SYS
-    AP --> SYS
-    OP --> SYS
-    SYS --> DB
-    SYS -.opcional.-> IMP
-```
+## Clases
 
-La impresora va con línea discontinua a propósito: si falla, el parqueadero
-sigue operando y los comprobantes quedan en una lista de pendientes.
+![Clases](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/clases.png?raw=true)
 
----
+## Componentes
 
-## Modelo de datos
+![Componentes](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/componentes.png?raw=true)
 
-Las entidades principales y cómo se relacionan.
+## Despliegue
 
-```mermaid
-erDiagram
-    PARQUEADERO ||--o{ ASIGNACION : "tiene"
-    USUARIO     ||--o{ ASIGNACION : "pertenece a"
-    PARQUEADERO ||--o{ TARIFA : "declara"
-    PARQUEADERO ||--o{ HORARIO : "declara"
-    PARQUEADERO ||--o{ CAPACIDAD : "declara"
-    PARQUEADERO ||--o{ CONVENIO : "acuerda"
-    PARQUEADERO ||--o{ TURNO : "organiza"
-    PARQUEADERO ||--o{ MOVIMIENTO : "registra"
-    TURNO       ||--o{ SESION_TURNO : "se abre como"
-    SESION_TURNO ||--o{ MOVIMIENTO : "atribuye"
-    TIPO_VEHICULO ||--o{ TARIFA : "se cobra con"
-    TIPO_VEHICULO ||--o{ MOVIMIENTO : "clasifica"
-    CONVENIO    ||--o{ CONVENIO_PLACA : "cubre"
-    MOVIMIENTO  ||--o{ CORRECCION : "puede corregirse con"
+![Despliegue](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/despliegue.png?raw=true)
 
-    PARQUEADERO {
-        uuid id PK
-        string nombre
-        string codigo "inmutable"
-        string estado
-    }
-    MOVIMIENTO {
-        uuid id PK
-        string placa_o_ficha
-        timestamp entrada_en
-        timestamp salida_en "nulo si sigue adentro"
-        int importe "entero, en pesos"
-        json tarifa_aplicada "copia"
-        json convenio_aplicado "copia"
-        string operario_entrada
-        string operario_salida
-    }
-    TARIFA {
-        uuid id PK
-        string modelo "por minuto o por intervalo"
-        int valor
-        int tarifa_plena
-        timestamp vigente_desde
-        timestamp vigente_hasta "nulo si rige"
-    }
-```
+## Secuencia — entrada por placa (HU-008)
 
-Las dos columnas `json` del movimiento son la clave del sistema: guardan una
-**copia** de las condiciones aplicadas, no una referencia. Por eso un cobro
-viejo sigue siendo explicable.
+![Secuencia — entrada por placa (HU-008)](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/secuencia-entrada.png?raw=true)
 
----
+## Secuencia — cobro y copia del cobro (HU-007, HU-004)
 
-## El flujo de la taquilla
+![Secuencia — cobro y copia del cobro (HU-007, HU-004)](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/secuencia-salida.png?raw=true)
 
-Lo que ocurre cuando el operario escribe una placa.
+## Procesos — atención de un vehículo
 
-```mermaid
-sequenceDiagram
-    actor OP as Operario
-    participant UI as Taquilla
-    participant DOM as Dominio
-    participant DB as PostgreSQL
+![Procesos — atención de un vehículo](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/proceso-taquilla.png?raw=true)
 
-    OP->>UI: escribe la placa y pulsa Enter
-    UI->>DOM: resolver(placa)
-    DOM->>DB: ¿está adentro? (con el ámbito puesto)
-    DB-->>DOM: movimiento abierto, o nada
+## Patrón Strategy
 
-    alt No está adentro
-        DOM->>DB: tarifa vigente del tipo
-        DOM-->>UI: ENTRADA · tipo y tarifa
-        OP->>UI: confirma
-        UI->>DOM: registrarEntrada
-        DOM->>DB: crea el movimiento
-        DOM-->>UI: comprobante
-    else Ya está adentro
-        DOM->>DB: convenios aplicables
-        DOM->>DOM: calcular importe (función pura)
-        DOM-->>UI: SALIDA · total y desglose
-        OP->>UI: confirma el cobro
-        UI->>DOM: registrarSalida
-        DOM->>DB: cierra con copia de tarifa y convenio
-        DOM-->>UI: comprobante
-    end
-```
+![Patrón Strategy](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/patron-strategy.png?raw=true)
 
----
+## Patrón Singleton
 
-## Estados de un movimiento
+![Patrón Singleton](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/patron-singleton.png?raw=true)
 
-```mermaid
-stateDiagram-v2
-    [*] --> Abierto : se registra la entrada
-    Abierto --> Cobrado : salida con cobro
-    Abierto --> Cortesia : salida sin cobro, con motivo
-    Cobrado --> Corregido : un administrador emite corrección
-    Cortesia --> [*]
-    Corregido --> [*]
-    Cobrado --> [*]
+## Modelo entidad-relación
 
-    note right of Cobrado
-        Inmutable: la base de datos
-        impide editarlo o borrarlo
-    end note
-    note right of Corregido
-        El original se conserva.
-        La corrección va al lado.
-    end note
-```
+![Modelo entidad-relación](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Database/imagenes/modelo-entidad-relacion-1.png?raw=true)
 
----
+## Diagramas por historia de usuario
 
-## Estados de un establecimiento
-
-```mermaid
-stateDiagram-v2
-    [*] --> Pendiente : alta
-    Pendiente --> Activo : se confirma
-    Activo --> Suspendido : falta de pago
-    Suspendido --> Activo : reactivación
-    Activo --> DadoDeBaja : baja lógica
-    Suspendido --> DadoDeBaja : baja lógica
-    DadoDeBaja --> [*]
-
-    note right of Suspendido
-        Modo restringido:
-        no entran vehículos nuevos,
-        pero los de adentro sí salen
-    end note
-```
-
-La baja es **lógica**, nunca física: el historial se conserva.
+Cada historia HU-001 a HU-010 tiene su diagrama de secuencia y de procesos: ver el
+[índice de diagramas](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/README.md#diagramas-por-historia-de-usuario).
