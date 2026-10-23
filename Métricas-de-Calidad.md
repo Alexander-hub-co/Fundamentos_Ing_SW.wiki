@@ -85,7 +85,7 @@ Una historia está terminada cuando:
 ```bash
 npx tsc --noEmit     # tipos
 npx eslint src       # análisis estático
-npx vitest run       # las 712 pruebas
+npx vitest run       # toda la suite de pruebas
 npm run build        # compilación para producción
 ```
 
