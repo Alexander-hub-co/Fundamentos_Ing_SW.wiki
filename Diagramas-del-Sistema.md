@@ -52,3 +52,12 @@ explicación, y se describen en el [SDD](https://github.com/Alexander-hub-co/Fun
 
 Cada historia HU-001 a HU-010 tiene su diagrama de secuencia y de procesos: ver el
 [índice de diagramas](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/README.md#diagramas-por-historia-de-usuario).
+
+## Otros flujos del sistema
+
+Diagramas de procesos y de secuencia de recibir y devolver una bicicleta, abrir y
+cerrar el turno, declarar y aplicar un convenio, declarar una tarifa, administrar
+la plataforma e iniciar sesión: ver [`Docs/Diagramas/flujos/`](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/flujos/README.md).
+
+![Recibir una bicicleta — procesos](https://github.com/Alexander-hub-co/Fundamentos_Ing_SW/blob/main/Docs/Diagramas/flujos/img/01-recibir-bicicleta-procesos.png?raw=true)
+
